@@ -32,3 +32,7 @@ impl VideoPacketHeader {
         }
     }
 }
+
+pub const FLAG_KEYFRAME: u8 = 0b0000_0001;
+pub const FLAG_FRAME_START: u8 = 0b0000_0010;
+pub const FLAG_FRAME_END: u8 = 0b0000_0100;
