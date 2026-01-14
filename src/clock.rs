@@ -6,17 +6,17 @@ pub struct Clock {
 }
 
 impl Clock {
-    pub fn new(&self) -> Self {
+    pub fn new() -> Self {
         Self {
             start: Instant::now(),
         }
     }
 
-    pub fn to_ms(&self) -> u64 {
+    pub fn now_ms(&self) -> u64 {
         self.start.elapsed().as_micros() as u64
     }
 
-    pub fn to_ns(&self) -> u64 {
+    pub fn now_ns(&self) -> u64 {
         self.start.elapsed().as_nanos() as u64
     }
 

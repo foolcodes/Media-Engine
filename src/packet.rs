@@ -21,7 +21,7 @@ impl VideoPacketHeader {
         buffer[22..24].copy_from_slice(&self.payload_len.to_be_bytes());
     }
 
-    pub fn deserialize(&self, buffer: &mut [u8]) -> Self {
+    pub fn deserialize(buffer: &[u8]) -> Self {
         Self {
             stream_id: u32::from_be_bytes(buffer[0..4].try_into().unwrap()),
             sequence_no: u32::from_be_bytes(buffer[4..8].try_into().unwrap()),
