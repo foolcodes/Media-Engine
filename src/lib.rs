@@ -1,4 +1,5 @@
 pub mod clock;
+pub mod depacketizer;
 pub mod jitter_buffer;
 pub mod packet;
 pub mod packetizer;
