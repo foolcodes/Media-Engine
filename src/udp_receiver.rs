@@ -7,6 +7,7 @@ use socket2::{Domain, Protocol, Socket, Type};
 
 use crate::{clock::Clock, packet::VideoPacketHeader};
 
+#[derive(Clone)]
 pub struct ReceivedPacket {
     pub header: VideoPacketHeader,
     pub payload: Vec<u8>,
