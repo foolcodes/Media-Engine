@@ -4,4 +4,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+anyhow = "1.0.100"
+ffmpeg-next = "8.0.0"
+nokhwa = "0.10.10"
 socket2 = "0.6.1"
