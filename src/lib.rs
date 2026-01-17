@@ -1,6 +1,8 @@
 pub mod clock;
+pub mod controller;
 pub mod decode_render;
 pub mod depacketizer;
+pub mod feedback;
 pub mod jitter_buffer;
 pub mod packet;
 pub mod packetizer;

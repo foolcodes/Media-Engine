@@ -1,7 +1,6 @@
 pub struct StreamStats {
     last_seq: Option<u32>,
     received: u64,
-    arrival_ms: u64,
     jitter_ms: f64,
     last_arrival_ms: Option<u64>,
     lost: u64,
@@ -12,7 +11,6 @@ impl StreamStats {
         Self {
             last_seq: None,
             received: 0,
-            arrival_ms: 0,
             jitter_ms: 0.0,
             lost: 0,
             last_arrival_ms: None,
