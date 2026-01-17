@@ -4,5 +4,6 @@ pub mod depacketizer;
 pub mod jitter_buffer;
 pub mod packet;
 pub mod packetizer;
+pub mod stats;
 pub mod udp_receiver;
 pub mod udp_sender;
